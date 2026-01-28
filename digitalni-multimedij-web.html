@@ -1,0 +1,329 @@
+projekt_web/
+│
+├── index.html
+├── o_meni.html
+├── vjezbe.html
+├── video.html
+│
+├── css/
+│   └── style.css
+│
+└── slike/
+    └── pozadina.jpg
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Andrea Tomić – Digitalni multimedij</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <ul class="nav">
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="o_meni.html">O meni</a></li>
+            <li><a href="vjezbe.html">Vježbe</a></li>
+            <li><a href="video.html">Video</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1>Andrea Tomić</h1>
+        <h2>Digitalni multimedij</h2>
+
+        <p>
+            Ja sam studentica Digitalnog multimedija.  
+            Dobrodošli na moje web stranice gdje možete vidjeti moje radove,
+            vježbe i video projekt izrađen u sklopu kolegija.
+        </p>
+    </div>
+
+</body>
+</html>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("../slike/pozadina.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* Navigacija */
+nav {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 10px 0;
+}
+
+.nav {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav li {
+    margin: 0 15px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* Sadržaj */
+.hero {
+    text-align: center;
+    margin-top: 120px;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>O meni – Andrea Tomić</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <ul class="nav">
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="o_meni.html">O meni</a></li>
+            <li><a href="vjezbe.html">Vježbe</a></li>
+            <li><a href="video.html">Video</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        <h1>O meni</h1>
+
+        <p>
+            Ja sam Andrea Tomić, studentica Digitalnog multimedija.
+            Zanimaju me grafički dizajn, video obrada, fotografija i web dizajn.
+            Kroz studij razvijam kreativne i tehničke vještine te volim raditi
+            projekte koji spajaju vizualnu estetiku i funkcionalnost.
+        </p>
+
+        <h2>Moji interesi</h2>
+
+        <div class="gallery">
+            <img src="https://www.pinterest.com/pin/379428337326091048/" alt="Grafički dizajn">
+            <img src="https://www.pinterest.com/pin/379428337326091048/" alt="Video obrada">
+            <img src="https://www.facebook.com/354689268002237/posts/zimska-idila/619684898169338/" alt="Fotografija">
+        </div>
+
+        <h2>Inspiracija</h2>
+
+        <p>
+            Inspiraciju za radove često pronalazim u suvremenom dizajnu i videu.
+            Jedan od zanimljivih primjera koji me inspirira nalazi se na sljedećem linku:
+        </p>
+
+        <a class="video-link" href="https://youtu.be/UZ_peeloxAA?si=xzzCwko3VHwczYkE" target="_blank">
+            Pogledaj vanjski video sadržaj
+        </a>
+    </div>
+.content {
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 70%;
+    margin: 80px auto;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.content h1, .content h2 {
+    text-align: center;
+}
+
+.gallery {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+}
+
+.gallery img {
+    width: 30%;
+    border-radius: 10px;
+}
+
+.video-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #ffd700;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.video-link:hover {
+    text-decoration: underline;
+}
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Vježbe – Andrea Tomić</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <ul class="nav">
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="o_meni.html">O meni</a></li>
+            <li><a href="vjezbe.html">Vježbe</a></li>
+            <li><a href="video.html">Video</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        <h1>Vježbe i projektni zadaci</h1>
+
+        <section class="vjezba">
+            <h2>Vježba 1 – Tipografija</h2>
+            <p>
+                U ovoj vježbi radila sam s fontovima i tipografijom te
+                učila osnovna pravila čitljivosti i vizualne hijerarhije.
+            </p>
+            <img src="c:\Users\Andrea\Documents\MOJA KRIVULJA.pdf" alt="Vježba 1">
+        </section>
+
+        <section class="vjezba">
+            <h2>Vježba 2 – Obrada slike</h2>
+            <p>
+                Cilj vježbe bio je upoznavanje s osnovnim alatima za obradu slike
+                i prilagodbu fotografija za web.
+            </p>
+            <img src="c:\Users\Andrea\Documents\vjezba 2..pdf" alt="Vježba 2">
+        </section>
+
+        <section class="vjezba">
+            <h2>Projektni zadatak – Multimedija</h2>
+            <p>
+                Projekt uključuje kombinaciju slike, videa i web elemenata
+                izrađenih tijekom semestra na kolegiju Digitalni multimedij.
+            </p>
+            <img src="c:\Users\Andrea\Documents\Andrea_Tomic_grupa_A.pdf" alt="Projektni zadatak">
+        </section>
+    </div>
+.vjezba {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.vjezba img {
+    width: 60%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.vjezba p {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Video projekt – Andrea Tomić</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <ul class="nav">
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="o_meni.html">O meni</a></li>
+            <li><a href="vjezbe.html">Vježbe</a></li>
+            <li><a href="video.html">Video</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        <h1>Video projekt</h1>
+
+        <!-- LOKALNI VIDEO -->
+        <video controls width="100%">
+            <source src="c:\Users\Andrea\Desktop\moj video Andrea Tomić.mp4" type="video/mp4">
+            Vaš preglednik ne podržava video element.
+        </video>
+
+        <h2>Korištene tehnike obrade videa</h2>
+
+        <ul class="video-opis">
+            <li>Kinemagraf u uvodnom dijelu videa (statična kamera)</li>
+            <li>Rezanje i spajanje više video isječaka</li>
+            <li>Fade In / Fade Out prijelazi između scena</li>
+            <li>Manipulacija brzinom (ubrzavanje/usporavanje)</li>
+            <li>Statični i animirani tekst</li>
+            <li>Osnovna korekcija boja</li>
+        </ul>
+    </div>
+video {
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+.video-opis {
+    margin-top: 30px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+projekt_web/
+│
+├── index.html
+├── o_meni.html
+├── vjezbe.html
+├── video.html
+│
+├── css/
+│   └── style.css
+│
+├── slike/
+│   ├── pozadina.jpg
+│   ├── interes1.jpg
+│   ├── interes2.jpg
+│   ├── interes3.jpg
+│   ├── vjezba1.jpg
+│   ├── vjezba2.jpg
+│   └── projekt.jpg
+│
+└── video/
+    └── video_projekt.mp4
+
+</body>
+</html>
